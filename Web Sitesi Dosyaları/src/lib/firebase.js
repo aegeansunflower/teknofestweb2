@@ -4,13 +4,13 @@ import { getFirestore } from "firebase/firestore";
 
 // BURAYA KENDİ FIREBASE BİLGİLERİNİ TEKRAR GİR
 const firebaseConfig = {
-  apiKey: "AIzaSyCyeFQdCKVJmkc7o_heLZnrm6YKfGFsT2g",
-  authDomain: "siberya-74d78.firebaseapp.com",
-  projectId: "siberya-74d78",
-  storageBucket: "siberya-74d78.firebasestorage.app",
-  messagingSenderId: "941428250486",
-  appId: "1:941428250486:web:53653913e65c1ea5c0cc57",
-  measurementId: "G-X5GM542FN1"
+  apiKey: "REMOVED",
+  authDomain: "REMOVED",
+  projectId: "REMOVED",
+  storageBucket: "REMOVED",
+  messagingSenderId: "REMOVED",
+  appId: "REMOVED",
+  measurementId: "REMOVED"
 };
 
 const app = initializeApp(firebaseConfig);
